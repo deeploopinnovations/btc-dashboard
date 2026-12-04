@@ -1202,6 +1202,28 @@
   "dvol": 64.37,
   "stale_inputs": [],
   "policy_sha256": "301635ff63a70ddf",
+  "forecaster_sha256": "9857566e04b73cf5",
+  "exit_price": 50623.19,
+  "btc_return": -0.06241788339080323,
+  "funding": -0.0005095574167965851,
+  "funding_complete": true,
+  "pnl": -0.011726321111295054,
+  "pnl_buy_hold": -0.061908325974006646,
+  "pnl_const": -0.00866716563636093,
+  "settled_utc": "2026-12-04T21:07:53.321562+00:00"
+ },
+ {
+  "anchor_utc": "2026-12-04T17:00:00+00:00",
+  "anchor_ts": 1796403600,
+  "decided_utc": "2026-12-04T21:07:53+00:00",
+  "late": true,
+  "entry_price": 50623.19,
+  "position": 0.1159,
+  "noctua_sigma_19h": 0.0469,
+  "noctua_ann_vol": 1.007,
+  "dvol": 76.33,
+  "stale_inputs": [],
+  "policy_sha256": "301635ff63a70ddf",
   "forecaster_sha256": "9857566e04b73cf5"
  }
 ]
