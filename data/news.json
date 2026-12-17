@@ -1,6 +1,27 @@
 {
   "items": [
     {
+      "headline": "Bitcoin Price Below $45K : Binance Loss Inflows Hit 14 , 600 BTC",
+      "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-binance-loss-inflows/",
+      "src": "newsbtc.com",
+      "date": "20261216T053000Z",
+      "sent": "neg"
+    },
+    {
+      "headline": "Kutluhan Akçın - 47 . 500 Dolarda soluklanan Bitcoin : Dokuz haftalık kabus bitti ama şimdi sahnede Trump var",
+      "url": "https://www.haberler.com/yazarlar/kutluhan-akcin/47500-dolarda-soluklanan-bitcoin-dokuz-haftalik-kabus-bitti-ama-simdi-sahnede-trump-var-7643/",
+      "src": "haberler.com",
+      "date": "20261215T033000Z",
+      "sent": "neu"
+    },
+    {
+      "headline": "Bitcoin Bear Market Could Bottom Between $18 , 930 and $31 , 550 if History Repeats",
+      "url": "https://www.fool.com/investing/2026/12/12/bitcoin-bear-market-could-bottom-between-usd18-930-and-usd31-550-if-history-repeats/?source=iedfolrf0000001",
+      "src": "fool.com",
+      "date": "20261213T030000Z",
+      "sent": "neg"
+    },
+    {
       "headline": "Always determine your local area , enforce nation constraints and you will position VPN or proxy fool around with",
       "url": "https://www.15rounds.com/2026/12/11/always-determine-your-local-area-enforce-nation-constraints-and-you-will-position-vpn-or-proxy-fool-around-with/",
       "src": "15rounds.com",
@@ -83,30 +104,9 @@
       "src": "github.com",
       "date": "20261206T041500Z",
       "sent": "neu"
-    },
-    {
-      "headline": "  Big Short  Michael Burry echoes Warren Buffett amid Bitcoin crash",
-      "url": "https://www.aol.com/articles/big-short-michael-burry-echoes-180202000.html",
-      "src": "aol.com",
-      "date": "20261205T213000Z",
-      "sent": "neg"
-    },
-    {
-      "headline": "Mark Cuban Admits  I Was Wrong . It Never Happened  About One Potential Crypto Application , As Bitcoin Falls To Its Lowest Level Since 2024",
-      "url": "https://247wallst.com/investing/2026/12/05/mark-cuban-admits-i-was-wrong-it-never-happened-about-one-potential-crypto-application-as-bitcoin-falls-to-its-lowest-level-since-2024/",
-      "src": "247wallst.com",
-      "date": "20261205T123000Z",
-      "sent": "neg"
-    },
-    {
-      "headline": "Bitcoin Holds Above $51 , 000 as Crypto - Linked Stocks Decline",
-      "url": "https://econotimes.com/Bitcoin-Holds-Above-51-000-as-Crypto-Linked-Stocks-Decline-1783294",
-      "src": "econotimes.com",
-      "date": "20261204T110000Z",
-      "sent": "neu"
     }
   ],
-  "ts": 1797046545694,
+  "ts": 1797477870488,
   "source": "GDELT",
-  "_updatedMs": 1797046545694
+  "_updatedMs": 1797477870488
 }
