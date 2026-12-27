@@ -1,152 +1,152 @@
 {
-  "anchor_utc": "2026-12-27 01:00:00+00:00",
-  "settle_utc": "2026-12-27 20:00:00+00:00",
+  "anchor_utc": "2026-12-27 08:00:00+00:00",
+  "settle_utc": "2026-12-28 03:00:00+00:00",
   "H_hours": 19,
-  "spot": 49200.01,
-  "sigma_window_pct": 2.477,
-  "sigma_annualized_pct": 53.2,
-  "trailing_rv_pct": 1.496,
-  "p_up": 0.4979,
-  "p_vol_amplify": 0.9543,
+  "spot": 49570.18,
+  "sigma_window_pct": 2.353,
+  "sigma_annualized_pct": 50.5,
+  "trailing_rv_pct": 1.319,
+  "p_up": 0.4843,
+  "p_vol_amplify": 0.9742,
   "safe_levels": [
     {
       "alpha": 0.01,
-      "call_strike": 53047.89,
-      "put_strike": 45565.29,
-      "call_pct": 7.821,
-      "put_pct": -7.388
+      "call_strike": 53279.56,
+      "put_strike": 46110.85,
+      "call_pct": 7.483,
+      "put_pct": -6.979
     },
     {
       "alpha": 0.02,
-      "call_strike": 52444.34,
-      "put_strike": 46108.61,
-      "call_pct": 6.594,
-      "put_pct": -6.283
+      "call_strike": 52691.76,
+      "put_strike": 46630.63,
+      "call_pct": 6.297,
+      "put_pct": -5.93
     },
     {
       "alpha": 0.05,
-      "call_strike": 51710.32,
-      "put_strike": 46780.64,
-      "call_pct": 5.102,
-      "put_pct": -4.917
+      "call_strike": 51985.14,
+      "put_strike": 47272.1,
+      "call_pct": 4.872,
+      "put_pct": -4.636
     },
     {
       "alpha": 0.1,
-      "call_strike": 51173.9,
-      "put_strike": 47282.15,
-      "call_pct": 4.012,
-      "put_pct": -3.898
+      "call_strike": 51470.85,
+      "put_strike": 47747.28,
+      "call_pct": 3.834,
+      "put_pct": -3.677
     },
     {
       "alpha": 0.2,
-      "call_strike": 50684.36,
-      "put_strike": 47741.83,
-      "call_pct": 3.017,
-      "put_pct": -2.964
+      "call_strike": 51001.69,
+      "put_strike": 48181.34,
+      "call_pct": 2.888,
+      "put_pct": -2.802
     }
   ],
   "barrier_curves": {
     "up": [
       {
         "pct": 0.5,
-        "price": 49446.01,
-        "touch_prob": 0.841
+        "price": 49818.03,
+        "touch_prob": 0.8323
       },
       {
         "pct": 1.0,
-        "price": 49692.01,
-        "touch_prob": 0.689
+        "price": 50065.88,
+        "touch_prob": 0.6728
       },
       {
         "pct": 1.5,
-        "price": 49938.01,
-        "touch_prob": 0.5493
+        "price": 50313.73,
+        "touch_prob": 0.5274
       },
       {
         "pct": 2.0,
-        "price": 50184.01,
-        "touch_prob": 0.4109
+        "price": 50561.58,
+        "touch_prob": 0.3826
       },
       {
         "pct": 3.0,
-        "price": 50676.01,
-        "touch_prob": 0.2027
+        "price": 51057.29,
+        "touch_prob": 0.1881
       },
       {
         "pct": 4.0,
-        "price": 51168.01,
-        "touch_prob": 0.1012
+        "price": 51552.99,
+        "touch_prob": 0.092
       },
       {
         "pct": 5.0,
-        "price": 51660.01,
-        "touch_prob": 0.0547
+        "price": 52048.69,
+        "touch_prob": 0.0473
       },
       {
         "pct": 7.5,
-        "price": 52890.01,
-        "touch_prob": 0.0126
+        "price": 53287.94,
+        "touch_prob": 0.0099
       },
       {
         "pct": 10.0,
-        "price": 54120.01,
-        "touch_prob": 0.0032
+        "price": 54527.2,
+        "touch_prob": 0.0026
       }
     ],
     "dn": [
       {
         "pct": -0.5,
-        "price": 48954.01,
-        "touch_prob": 0.8451
+        "price": 49322.33,
+        "touch_prob": 0.8363
       },
       {
         "pct": -1.0,
-        "price": 48708.01,
-        "touch_prob": 0.6966
+        "price": 49074.48,
+        "touch_prob": 0.6801
       },
       {
         "pct": -1.5,
-        "price": 48462.01,
-        "touch_prob": 0.5597
+        "price": 48826.63,
+        "touch_prob": 0.5373
       },
       {
         "pct": -2.0,
-        "price": 48216.01,
-        "touch_prob": 0.4248
+        "price": 48578.78,
+        "touch_prob": 0.3916
       },
       {
         "pct": -3.0,
-        "price": 47724.01,
-        "touch_prob": 0.2088
+        "price": 48083.07,
+        "touch_prob": 0.1874
       },
       {
         "pct": -4.0,
-        "price": 47232.01,
-        "touch_prob": 0.1056
+        "price": 47587.37,
+        "touch_prob": 0.0912
       },
       {
         "pct": -5.0,
-        "price": 46740.01,
-        "touch_prob": 0.0577
+        "price": 47091.67,
+        "touch_prob": 0.0471
       },
       {
         "pct": -7.5,
-        "price": 45510.01,
-        "touch_prob": 0.0137
+        "price": 45852.42,
+        "touch_prob": 0.01
       },
       {
         "pct": -10.0,
-        "price": 44280.01,
-        "touch_prob": 0.0035
+        "price": 44613.16,
+        "touch_prob": 0.0027
       }
     ]
   },
   "model": "NOCTUA-v2",
   "sigma_functional": {
     "reported": "mean",
-    "sigma_med_pct": 2.241,
-    "sigma_mean_pct": 2.477,
-    "mean_over_median": 1.1053,
+    "sigma_med_pct": 2.117,
+    "sigma_mean_pct": 2.353,
+    "mean_over_median": 1.1114,
     "why": "QLIKE is minimised by the conditional MEAN of variance; sigma_mean is that mean, from the same forward pass. See P3-functional-parity.",
     "applies_to": "sigma_window_pct and sigma_annualized_pct only; barrier_curves, safe_levels and p_up are built from pred['sigma_atoms'] and p_vol_amplify from pred['qa'], so none of them can see this choice (P3-barrier-channel)"
   },
@@ -165,19 +165,19 @@
     "applies_to": "the anchor, hence sigma_med, sigma_mean, sigma_atoms, every barrier curve, safe level and p_up, and the trailing vol_calibration factor (computed from the same anchor). Asserted in tests/test_hour_anchor.py."
   },
   "sigma_scale": {
-    "scale": 1.2226,
+    "scale": 1.2957,
     "applied": false,
     "n_settled_episodes": 60,
     "note": "NO LONGER APPLIED. Superseded by the exact conditional mean; reported for comparison only. trailing 60d QLIKE scalar over 60 settled episodes",
     "applies_to": "nothing -- retained as a field for continuity"
   },
   "vol_calibration": {
-    "factor": 1.0523,
+    "factor": 1.0845,
     "applied": true,
     "n_settled_episodes": 60,
     "window_days": 60,
     "note": "trailing 60d median over 60 settled episodes"
   },
   "source": "bitstamp:btcusd",
-  "history_hours": 11118
+  "history_hours": 11125
 }
